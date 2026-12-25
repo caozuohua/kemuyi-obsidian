@@ -1,0 +1,13 @@
+Repository licensing / 仓库授权
+
+This repository uses separate licenses for different material.
+
+1. Original learning content (only to the extent the rights holders can grant those rights): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+   See LICENSES/CC-BY-NC-SA-4.0.txt and https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.
+
+2. Original software code and software-specific documentation: MIT License.
+   See LICENSES/MIT.txt.
+
+3. Third-party material, laws, standards, externally sourced materials and links are not relicensed here. Public-domain material and legally permitted exceptions retain their existing status.
+
+These licenses apply to their respective material, not as alternative licenses for the entire repository. See docs/LICENSING.md for the scope, attribution and contribution guidance.

@@ -1,0 +1,10 @@
+Original learning content license
+
+The original learning notes, original illustrations and original exercises in this repository, including their original organization and explanations, are licensed by their rights holders under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (SPDX-License-Identifier: CC-BY-NC-SA-4.0).
+
+Attribution: kemuyi-obsidian contributors (maintainer: caozuohua)
+Source: https://github.com/caozuohua/kemuyi-obsidian
+License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Official legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The official legal code governs; this notice does not amend it. Third-party material is excluded. Public-domain material and applicable statutory exceptions are unaffected.

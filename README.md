@@ -53,4 +53,10 @@ python3 -m unittest discover -s tests -v
 - [路线图](docs/ROADMAP.md) · [更新记录](CHANGELOG.md) · [发布流程](docs/release-process.md)
 - [安全与隐私](SECURITY.md) · [授权说明](docs/LICENSING.md)
 
-仓库目前公开可阅读。再分发、改编及商业使用须以最终授权声明和依法适用的权利为准；尚未采用正式开放许可，不应将公开访问等同于版权授权。
+## 授权
+
+- 原创学习内容：[CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)，允许署名后的非商业分享和改编，改编作品须按相同或兼容许可共享。
+- 原创软件代码：[MIT](LICENSES/MIT.txt)，允许商业使用，按条款保留许可声明。
+- 法规、标准及第三方资料不自动纳入授权；公共领域与法定例外不受额外限制。
+
+详见 [仓库许可](LICENSE) 与 [授权范围](docs/LICENSING.md)。
