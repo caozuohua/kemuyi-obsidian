@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "points-overview",
+      "category": "penalties",
+      "path": "nodes/扣分总览.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "points-12",
+      "category": "penalties",
+      "path": "nodes/12分情形.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "points-9-6",
+      "category": "penalties",
+      "path": "nodes/9分与6分情形.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "points-3-1",
+      "category": "penalties",
+      "path": "nodes/3分与1分情形.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "fines",
+      "category": "penalties",
+      "path": "nodes/罚款.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "alcohol",
+      "category": "penalties",
+      "path": "nodes/酒驾醉驾.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "speed-load",
+      "category": "penalties",
+      "path": "nodes/超速超载.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "speed",
+      "category": "traffic",
+      "path": "nodes/速度规定.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "yield",
+      "category": "traffic",
+      "path": "nodes/让行规则.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "passing",
+      "category": "traffic",
+      "path": "nodes/会车与超车.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "turning",
+      "category": "traffic",
+      "path": "nodes/倒车与掉头.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "parking",
+      "category": "traffic",
+      "path": "nodes/停车规定.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "motorway",
+      "category": "traffic",
+      "path": "nodes/高速公路.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "pedestrians",
+      "category": "traffic",
+      "path": "nodes/行人与非机动车.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "traffic-signs",
+      "category": "signs",
+      "path": "nodes/交通标志.md",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "road-markings",
+      "category": "signs",
+      "path": "nodes/交通标线.md",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "signals",
+      "category": "signs",
+      "path": "nodes/信号灯.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "police-signals",
+      "category": "signs",
+      "path": "nodes/交警手势.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "lighting",
+      "category": "signs",
+      "path": "nodes/灯光使用.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "weather",
+      "category": "safety",
+      "path": "nodes/特殊天气.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "crashes",
+      "category": "safety",
+      "path": "nodes/事故处理.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "restraints",
+      "category": "safety",
+      "path": "nodes/安全带与头盔.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "school-emergency",
+      "category": "safety",
+      "path": "nodes/校车与特种车辆.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "driver-license",
+      "category": "documents",
+      "path": "nodes/驾驶证管理.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "vehicle-management",
+      "category": "documents",
+      "path": "nodes/机动车管理.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "probation",
+      "category": "documents",
+      "path": "nodes/实习期.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "electric-vehicles",
+      "category": "documents",
+      "path": "nodes/新能源车.md",
+      "review_status": "needs-review"
+    },
+    {
+      "id": "common-errors",
+      "category": "practice",
+      "path": "nodes/易错题型.md",
+      "review_status": "source-linked"
+    }
+  ]
+}
