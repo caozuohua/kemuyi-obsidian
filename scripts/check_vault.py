@@ -14,7 +14,7 @@ FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
 HTTPS = re.compile(r"\]\(https://[^\s)]+\)")
 DATE = re.compile(r"核对日期[：: ]+(\d{4}-\d{2}-\d{2})")
 SECTIONS = re.compile(r"^## (?:校对依据|进一步查阅依据)\s*$", re.M)
-CATEGORY = {"penalties", "traffic", "signs", "safety", "documents", "practice"}
+CATEGORY = {"penalties", "traffic", "signs", "safety", "documents", "practice", "vehicle"}
 MD_LINK = re.compile(r"\[[^\]\n]+\]\(([^\s)]+)\)")
 
 

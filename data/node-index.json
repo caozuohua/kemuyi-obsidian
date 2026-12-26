@@ -168,6 +168,222 @@
       "category": "practice",
       "path": "nodes/易错题型.md",
       "review_status": "source-linked"
+    },
+    {
+      "id": "licence-classes",
+      "category": "documents",
+      "path": "nodes/准驾车型对照.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "learner-permit",
+      "category": "documents",
+      "path": "nodes/学习驾驶证明.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "licence-replacement",
+      "category": "documents",
+      "path": "nodes/驾驶证遗失与损毁.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "licence-deferral",
+      "category": "documents",
+      "path": "nodes/驾驶证延期办理.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "licence-review",
+      "category": "documents",
+      "path": "nodes/驾驶证审验.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "licence-restoration",
+      "category": "documents",
+      "path": "nodes/驾驶资格注销与恢复.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "registration-changes",
+      "category": "documents",
+      "path": "nodes/变更登记与备案.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "registration-transfer",
+      "category": "documents",
+      "path": "nodes/机动车转让登记.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "registration-mortgage",
+      "category": "documents",
+      "path": "nodes/抵押登记与解除.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "registration-cancellation",
+      "category": "documents",
+      "path": "nodes/机动车注销登记.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "plate-retention",
+      "category": "documents",
+      "path": "nodes/原号牌号码使用.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "temporary-plates",
+      "category": "documents",
+      "path": "nodes/临时行驶车号牌.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "points-cycle",
+      "category": "penalties",
+      "path": "nodes/记分周期与清除.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "full-points",
+      "category": "penalties",
+      "path": "nodes/满分学习与考试.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "points-reduction",
+      "category": "penalties",
+      "path": "nodes/学法减分.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "crash-report",
+      "category": "safety",
+      "path": "nodes/事故报警信息.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "crash-evidence",
+      "category": "safety",
+      "path": "nodes/事故取证与协商.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "compulsory-cover",
+      "category": "safety",
+      "path": "nodes/交强险与赔偿.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "breakdown-towing",
+      "category": "safety",
+      "path": "nodes/故障车牵引.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "merge-alternately",
+      "category": "traffic",
+      "path": "nodes/排队与交替通行.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "junction-turn",
+      "category": "traffic",
+      "path": "nodes/路口转弯与环岛.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "signals-change",
+      "category": "traffic",
+      "path": "nodes/转向灯与变道.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "railway-crossing",
+      "category": "traffic",
+      "path": "nodes/铁路道口.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "fatigue",
+      "category": "traffic",
+      "path": "nodes/休息与疲劳驾驶.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "safe-attention",
+      "category": "traffic",
+      "path": "nodes/妨碍安全驾驶.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "roof-load",
+      "category": "traffic",
+      "path": "nodes/车顶行李与载物.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "lane-signals",
+      "category": "traffic",
+      "path": "nodes/车道信号与方向指示.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "dashboard-check",
+      "category": "vehicle",
+      "path": "nodes/仪表自检与故障提示.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "engine-alerts",
+      "category": "vehicle",
+      "path": "nodes/机油压力与水温.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "engine-charge",
+      "category": "vehicle",
+      "path": "nodes/电瓶与发动机故障灯.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "brake-abs",
+      "category": "vehicle",
+      "path": "nodes/制动系统与ABS.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "steering-assist",
+      "category": "vehicle",
+      "path": "nodes/转向助力警告.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "tyre-pressure",
+      "category": "vehicle",
+      "path": "nodes/轮胎与胎压.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "restraint-alerts",
+      "category": "vehicle",
+      "path": "nodes/安全气囊与安全带提示.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "wipers",
+      "category": "vehicle",
+      "path": "nodes/雨刮器与清洗器.md",
+      "review_status": "source-linked"
+    },
+    {
+      "id": "defog",
+      "category": "vehicle",
+      "path": "nodes/前后窗除雾.md",
+      "review_status": "source-linked"
     }
   ]
 }
