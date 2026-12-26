@@ -121,6 +121,16 @@ class VaultChecks(unittest.TestCase):
         self.change("Example.", "```markdown\n[[not-existing]]\n```")
         self.assertEqual(validate(self.root)[0], [])
 
+    def test_missing_image(self):
+        self.change("Example.", "![标志](images/missing.png)")
+        self.check_error("missing local link")
+
+    def test_nested_note_must_be_indexed(self):
+        nested = self.root / "nodes/signs"
+        nested.mkdir()
+        (nested / "B.md").write_text(NOTE, encoding="utf8")
+        self.check_error("not indexed")
+
     def test_missing_index(self):
         self.index.unlink()
         self.check_error("invalid or missing index")

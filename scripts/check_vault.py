@@ -15,7 +15,7 @@ HTTPS = re.compile(r"\]\(https://[^\s)]+\)")
 DATE = re.compile(r"核对日期[：: ]+(\d{4}-\d{2}-\d{2})")
 SECTIONS = re.compile(r"^## (?:校对依据|进一步查阅依据)\s*$", re.M)
 CATEGORY = {"penalties", "traffic", "signs", "safety", "documents", "practice"}
-MD_LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^\s)]+)\)")
+MD_LINK = re.compile(r"\[[^\]\n]+\]\(([^\s)]+)\)")
 
 
 def markup_lines(content: str):
@@ -44,7 +44,7 @@ def table_width(line: str) -> int | None:
 
 def validate(root: Path) -> tuple[list[str], dict[str, int]]:
     errors = []
-    paths = sorted([*root.glob("*.md"), *root.glob("nodes/*.md"), *root.glob("docs/**/*.md")])
+    paths = sorted([*root.glob("*.md"), *root.glob("nodes/**/*.md"), *root.glob("docs/**/*.md")])
     files = {p.relative_to(root).as_posix(): p.read_text(encoding="utf-8") for p in paths}
     nodes = {p for p in files if p.startswith("nodes/")}
     names = {}
