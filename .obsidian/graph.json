@@ -1,0 +1,79 @@
+{
+  "collapse-filter": true,
+  "search": "path:/^(nodes\\/.*|科目一总览|考试须知|法规来源与校对)\\.md$/",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "file:/^(科目一总览)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 16765541
+      }
+    },
+    {
+      "query": "file:/^(扣分总览|12分情形|9分与6分情形|3分与1分情形|罚款|酒驾醉驾|超速超载|记分周期与清除|满分学习与考试|学法减分)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 16741244
+      }
+    },
+    {
+      "query": "file:/^(速度规定|让行规则|会车与超车|倒车与掉头|停车规定|高速公路|行人与非机动车|排队与交替通行|路口转弯与环岛|转向灯与变道|铁路道口|休息与疲劳驾驶|妨碍安全驾驶|车顶行李与载物|车道信号与方向指示)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 4249021
+      }
+    },
+    {
+      "query": "file:/^(交通标志|交通标线|信号灯|交警手势|灯光使用)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 16751949
+      }
+    },
+    {
+      "query": "file:/^(特殊天气|事故处理|安全带与头盔|校车与特种车辆|事故报警信息|事故取证与协商|交强险与赔偿|故障车牵引)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 7981152
+      }
+    },
+    {
+      "query": "file:/^(驾驶证管理|机动车管理|实习期|新能源车|准驾车型对照|学习驾驶证明|驾驶证遗失与损毁|驾驶证延期办理|驾驶证审验|驾驶资格注销与恢复|变更登记与备案|机动车转让登记|抵押登记与解除|机动车注销登记|原号牌号码使用|临时行驶车号牌)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 6660094
+      }
+    },
+    {
+      "query": "file:/^(仪表自检与故障提示|机油压力与水温|电瓶与发动机故障灯|制动系统与ABS|转向助力警告|轮胎与胎压|安全气囊与安全带提示|雨刮器与清洗器|前后窗除雾)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 11899391
+      }
+    },
+    {
+      "query": "file:/^(易错题型|考试须知|法规来源与校对)\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 15632335
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 0.72,
+  "collapse-forces": true,
+  "centerStrength": 0.61,
+  "repelStrength": 13.5,
+  "linkStrength": 0.76,
+  "linkDistance": 135,
+  "scale": 0.46,
+  "close": true
+}

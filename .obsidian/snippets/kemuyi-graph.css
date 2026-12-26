@@ -1,0 +1,45 @@
+/* 仅调整全局关系图谱。颜色顺序对应 graph.json 中的八个颜色组。 */
+.workspace-leaf-content[data-type="graph"] > .view-content {
+  container: kemuyi-map / size;
+  --map-legend: #475569;
+  --map-tools: #e5ecf5;
+  background: radial-gradient(ellipse at center, #fff, #f1f5fa);
+}
+
+.theme-dark .workspace-leaf-content[data-type="graph"] > .view-content {
+  --map-legend: #b9cada;
+  --map-tools: #202e41;
+  background: radial-gradient(ellipse at center, #192538, #101722 85%);
+}
+
+.workspace-leaf-content[data-type="graph"] .graph-controls.is-close {
+  background-color: var(--map-tools);
+  --icon-color: var(--map-legend);
+}
+
+/* 小窗、分屏和移动端给节点留出空间。图例不截获点击、拖动或缩放。 */
+@container kemuyi-map (min-width: 760px) and (min-height: 435px) {
+  .workspace-leaf-content[data-type="graph"] > .view-content::after {
+    content: "科目一总览\A记分处罚\A道路通行\A标志信号\A安全事故\A证件车辆\A车辆基础\A应试资料";
+    position: absolute;
+    left: 20px;
+    top: 18px;
+    z-index: 1;
+    pointer-events: none;
+    user-select: none;
+    padding-left: 18px;
+    white-space: pre;
+    font: 500 12px/23px var(--font-interface);
+    color: var(--map-legend);
+    letter-spacing: 0.04em;
+    background:
+      radial-gradient(circle at 5px 11.5px, #ffd265 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 34.5px, #ff737c 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 57.5px, #40d5bd 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 80.5px, #ff9d4d 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 103.5px, #79c860 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 126.5px, #659ffe 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 149.5px, #b591ff 4px, transparent 4.8px),
+      radial-gradient(circle at 5px 172.5px, #ee87cf 4px, transparent 4.8px);
+  }
+}
